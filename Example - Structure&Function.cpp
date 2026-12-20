@@ -151,7 +151,7 @@ void addProduct(Product productss[], int &count) 						// ampersand "&" needed b
     cin >> p.quantity;
 
     // Add new product to array
-    productss[count++] = p;										// use the current value of count first, then add 1 to it (product[count] = p --> count = count + 1 )
+    productss[count++] = p;										// use the current value of count first, then add 1 to it (product[count] = p >>> count = count + 1 )
 
     cout << "Product added successfully!" << endl ;
 }
