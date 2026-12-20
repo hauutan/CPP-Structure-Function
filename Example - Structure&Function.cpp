@@ -16,7 +16,7 @@ struct Product {
 };
 
 // Function prototypes declarations, necessary as main() calls for functions before seeing their definitions
-int readInventory(Product x[]);             	// Reads products from file, the function neeeds to return the count value for the "productss" struct variable array, so return type is "int", not "void"
+int readInventory(Product x[]);             	// Reads products from file
 void addProduct(Product x[], int &y);        	// Adds a new product into array
 void displayAll(Product x[], int y);         	// Shows all products
 void updateQuantity(Product x[], int y);     	// Updates a product's quantity
